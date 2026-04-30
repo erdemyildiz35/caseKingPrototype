@@ -1,0 +1,16 @@
+C:\Users\erdem\source\repos\CaseKingDashv1\bin\Debug\net8.0-windows\CaseKingDashv1.exe
+C:\Users\erdem\source\repos\CaseKingDashv1\bin\Debug\net8.0-windows\CaseKingDashv1.deps.json
+C:\Users\erdem\source\repos\CaseKingDashv1\bin\Debug\net8.0-windows\CaseKingDashv1.runtimeconfig.json
+C:\Users\erdem\source\repos\CaseKingDashv1\bin\Debug\net8.0-windows\CaseKingDashv1.dll
+C:\Users\erdem\source\repos\CaseKingDashv1\bin\Debug\net8.0-windows\CaseKingDashv1.pdb
+C:\Users\erdem\source\repos\CaseKingDashv1\obj\Debug\net8.0-windows\CaseKingDashv1.Form1.resources
+C:\Users\erdem\source\repos\CaseKingDashv1\obj\Debug\net8.0-windows\CaseKingDashv1.csproj.GenerateResource.cache
+C:\Users\erdem\source\repos\CaseKingDashv1\obj\Debug\net8.0-windows\CaseKingDashv1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\erdem\source\repos\CaseKingDashv1\obj\Debug\net8.0-windows\CaseKingDashv1.AssemblyInfoInputs.cache
+C:\Users\erdem\source\repos\CaseKingDashv1\obj\Debug\net8.0-windows\CaseKingDashv1.AssemblyInfo.cs
+C:\Users\erdem\source\repos\CaseKingDashv1\obj\Debug\net8.0-windows\CaseKingDashv1.csproj.CoreCompileInputs.cache
+C:\Users\erdem\source\repos\CaseKingDashv1\obj\Debug\net8.0-windows\CaseKingDashv1.dll
+C:\Users\erdem\source\repos\CaseKingDashv1\obj\Debug\net8.0-windows\refint\CaseKingDashv1.dll
+C:\Users\erdem\source\repos\CaseKingDashv1\obj\Debug\net8.0-windows\CaseKingDashv1.pdb
+C:\Users\erdem\source\repos\CaseKingDashv1\obj\Debug\net8.0-windows\CaseKingDashv1.genruntimeconfig.cache
+C:\Users\erdem\source\repos\CaseKingDashv1\obj\Debug\net8.0-windows\ref\CaseKingDashv1.dll
